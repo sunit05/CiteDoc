@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.rag.app.document.DocumentControllerTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.267 s -- in com.rag.app.document.DocumentControllerTest

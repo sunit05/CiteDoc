@@ -1,0 +1,13 @@
+com\rag\app\document\DocumentService.class
+com\rag\app\document\DocumentEntity.class
+com\rag\app\document\exception\GlobalExceptionHandler.class
+com\rag\app\document\DocumentConfig.class
+com\rag\app\document\DocumentStatus.class
+com\rag\app\document\storage\FileStorageService.class
+com\rag\app\RagApplication.class
+com\rag\app\document\exception\InvalidDocumentException.class
+com\rag\app\document\storage\UploadProperties.class
+com\rag\app\document\DocumentController.class
+com\rag\app\document\exception\DocumentNotFoundException.class
+com\rag\app\document\DocumentRepository.class
+com\rag\app\document\dto\DocumentResponse.class

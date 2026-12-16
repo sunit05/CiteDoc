@@ -1,0 +1,41 @@
+spring:
+  application:
+    name: rag-app
+  datasource:
+    url: jdbc:postgresql://localhost:5432/rag
+    username: rag
+    password: rag
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  sql:
+    init:
+      mode: always
+      continue-on-error: true
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+  ai:
+    vectorstore:
+      pgvector:
+        initialize-schema: false
+
+app:
+  upload:
+    dir: ./uploads
+    max-file-size-bytes: 10485760
+    allowed-extensions:
+      - pdf
+      - txt
+      - md
+    allowed-content-types:
+      - application/pdf
+      - text/plain
+      - text/markdown
+      - text/x-markdown
