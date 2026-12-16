@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RAG App
 
 Spring Boot 3 / Java 17 scaffold for a document-based RAG pipeline. This phase supports **document upload and status tracking** only. Chunking, embeddings, and retrieval are not implemented yet.
@@ -51,3 +52,7 @@ mvn test
 ## Documentation
 
 See [DEVELOPER.md](DEVELOPER.md) for configuration, architecture, and extension notes.
+=======
+# CiteDoc
+Document upload API for a Spring Boot RAG pipeline (pgvector + Spring AI)
+>>>>>>> 925a1a886fa5d6175e7e85ac17c5d924b419ba9d
